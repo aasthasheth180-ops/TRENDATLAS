@@ -473,8 +473,8 @@ def build_data_health_artifact(raw, intel):
         ],
         labels=[
             "Top 10",
-            "Rank 11â€“50",
-            "Rank 51â€“100",
+            "Rank 11–50",
+            "Rank 51–100",
             "101+",
         ],
         include_lowest=True,
